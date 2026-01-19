@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        //TERNARY OPERATOR
+        let age = 20;
+        // if (age > 18) {
+        //     console.log("Yes, you can vote.");
+        // } else {
+        //     console.log("No, you cannot vote.");
+        // }
+        let canVote = age >18 ? "Yes, you can vote." : "No, you cannot vote."; // let variable = condition ? value if true : value if false
+        console.log(canVote);
+
+        //GUARD OPERATOR
+        let age;
+        let finalAge = age || "Age is not defined"; // let variable = value if true || fallback value
+        console.log(age);
+        console.log(finalAge);
+
+        //DEFAULT OPERATOR
+        //similar to guard operator but only works with null or undefined
+
+        console.log("Hi this is Autoboxing".toUpperCase()); //AUTOMATIC CONVERSION OF PRIMITIVE TO OBJECT
+    </script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra Bag</title>
+    <link rel="stylesheet" href="practice1.css">
+</head>
+<body>
+    <main>
+        <button class="bag-button" onclick="
+            cartCount++;
+            document.querySelector('#cart-summary').innerText = `Your Bag has ${cartCount} items`;">Add to Bag</button>
+        <button class="wish-button" onclick="
+        cartCount--;
+        document.querySelector('#cart-summary').innerText = `Your Bag has ${cartCount} items`;">MOVE TO WISHLIST</button>
+        <button class="bag-button" onclick="
+        cartCount+=2
+        document.querySelector('#cart-summary').innerText = `Your Bag has ${cartCount} items`;">Add 1+1 sale items</button>
+        <br><hr>
+        <h1 id="cart-summary"></h1>
+    </main>
+    <script>
+        let cartCount = 0;
+        document.querySelector("#cart-summary").innerText = `Your Bag has ${cartCount} items`;
+    </script>
+</body>
+</html>
